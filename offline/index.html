@@ -214,6 +214,15 @@ td.k{color:var(--accent)}
 .item dt{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.02em}
 .item dd{margin:2px 0 0;font-size:16px;line-height:1.55}
 .item dd + dt{padding-top:10px;border-top:1px dashed var(--line)}
+.item.wide{grid-column:1/-1}
+.item dd .sub{display:inline-block;margin-top:4px;font-size:14.5px;color:var(--muted)}
+.angles{margin:12px 0 0;padding-left:20px;display:grid;gap:4px;font-size:15.5px;font-weight:700}
+.perks{list-style:none;margin:0;padding:0;counter-reset:k;display:grid;gap:10px}
+.perks li{counter-increment:k;position:relative;display:grid;gap:4px;padding:16px 16px 16px 58px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.perks li::before{content:counter(k,decimal-leading-zero);position:absolute;left:16px;top:15px;font-family:var(--f-display);font-weight:700;font-size:18px;color:var(--accent)}
+.perks b{font-size:16.5px;line-height:1.5}
+.perks span{font-size:14.5px;color:var(--muted)}
+.perks-note{margin:0 0 12px;font-size:14px;color:var(--muted)}
 
 /* ---- lock ---- */
 .lock{min-height:60vh;display:grid;place-items:center}
@@ -247,8 +256,9 @@ td.k{color:var(--accent)}
   <div class="guide-head">
     <div class="eyebrow">02 · 오프라인 방문 콘텐츠</div>
     <h2>오프라인 방문 가이드</h2>
-    <p class="note">자세한 가이드는 추후 전달 예정입니다.</p>
     <div class="facts">
+      <span class="fact"><b>주차</b>1주차 · 12/4 – 12/10</span>
+      <span class="fact"><b>핵심 방향</b>성수에서 즐기는 새로운 쇼핑 경험</span>
       <span class="fact"><b>목표 반응</b>“여기는 꼭 가봐야겠다.”</span>
     </div>
   </div>
@@ -266,7 +276,8 @@ td.k{color:var(--accent)}
       <div><dt>필수 사항</dt><dd>2차 활용 및 파트너십 코드 제공 필수</dd></div>
       <div><dt>파트너십 코드</dt><dd>담당자에게 카톡으로 전달</dd></div>
       <div><dt>주소</dt><dd>서울 성동구 서울숲4길 22-13</dd></div>
-      <div><dt>운영시간 · 혜택</dt><dd>추후 안내</dd></div>
+      <div><dt>운영시간</dt><dd>11:00 – 20:00</dd></div>
+      <div><dt>혜택</dt><dd><a href="#perks">아래 혜택 안내 참고</a></dd></div>
     </dl>
   </div>
 
@@ -277,20 +288,45 @@ td.k{color:var(--accent)}
 
   <div class="concept">
     <div class="eyebrow">콘텐츠 콘셉트</div>
-    <q>성수에서 쇼핑하러 갔다가 놀고, 체험하고, 새로운 취향까지 발견한 곳.</q>
-    <p class="concept-body">틈결은 단순히 상품을 구매하는 편집숍이 아닙니다.<br>틈결에서만 만날 수 있는 상품부터 직접 참여하는 체험, 매주 달라지는 패션 팝업까지 다양한 즐길거리를 소개해 주세요.</p>
+    <q>성수·서울숲에 내년 1월까지 매주 새롭게 즐길 수 있는 놀거리가 생겼다!</q>
+    <p class="concept-body">단순한 팝업스토어 소개보다는 크리에이터님이 직접 틈결을 방문하고 즐기는 모습을 통해, 시청자들도 함께 방문하고 싶어지는 콘텐츠를 만들어 주세요.</p>
+    <ul class="angles">
+      <li>연인과 함께 즐기는 새로운 이색 데이트 코스</li>
+      <li>친구들과 만나서 놀기 좋은 새로운 약속 장소</li>
+      <li>지난주에 방문했어도 이번 주에 또 방문하고 싶은 성수 핫플레이스</li>
+    </ul>
+  </div>
+
+  <p class="note">크리에이터님만의 개성과 자유로운 창작 방식을 존중합니다. 아래 소구점을 참고해 평소 콘텐츠 스타일에 맞게 재미있게 풀어 주세요.<br>팝업 오픈 이후 콘텐츠가 최대한 빠르게 업로드될 수 있도록, 일정이 타이트하지만 협조 부탁드립니다.</p>
+
+  <div>
+    <h2>참고 영상</h2>
+    <ul class="folder-list">
+      <li><a href="https://www.youtube.com/watch?v=ECyYN1waIwQ" target="_blank" rel="noopener"><span>틈결 브랜드 Chapter 01 : 팝업 영상</span><span>YouTube →</span></a></li>
+    </ul>
   </div>
 
   <div>
     <h2>필수 콘텐츠 구성</h2>
     <div class="items">
-      <div class="item"><h3>오리지널 상품</h3><dl><dt>필수 촬영 내용</dt><dd>ON-BAG POUCH 및 틈결 자체 상품</dd><dt>전달할 메시지</dt><dd>다른 곳에서 만나기 어려운 디자인</dd></dl></div>
-      <div class="item"><h3>글로벌 IP 상품</h3><dl><dt>필수 촬영 내용</dt><dd>틈결 단독·선발매 상품 중심</dd><dt>전달할 메시지</dt><dd>틈결에 방문해야 발견할 수 있는 상품</dd></dl></div>
-      <div class="item"><h3>DIY 프로모션</h3><dl><dt>필수 촬영 내용</dt><dd>직접 참여하고 완성하는 과정</dd><dt>전달할 메시지</dt><dd>상품을 구매하는 것 이상의 즐거움</dd></dl></div>
-      <div class="item"><h3>2층 패션 팝업</h3><dl><dt>필수 촬영 내용</dt><dd>방문 주차의 패션 브랜드 및 구매 혜택</dd><dt>전달할 메시지</dt><dd>매주 새로운 브랜드를 만날 수 있는 공간</dd></dl></div>
-      <div class="item"><h3>3층 체험존</h3><dl><dt>필수 촬영 내용</dt><dd>직접 체험하고 사진을 촬영하는 모습</dd><dt>전달할 메시지</dt><dd>쇼핑과 함께 즐기는 이색적인 공간</dd></dl></div>
-      <div class="item"><h3>방문 안내</h3><dl><dt>필수 촬영 내용</dt><dd>위치·운영시간·진행 중인 혜택</dd><dt>전달할 메시지</dt><dd>지금 방문해야 하는 이유</dd></dl></div>
+      <div class="item"><h3>오리지널 상품</h3><dl><dt>필수 촬영 내용</dt><dd>ON-BAG POUCH 및 틈결 자체 상품 7종</dd><dt>전달할 메시지</dt><dd>나의 취향을 마음껏 펼칠 수 있는 On-Bag Pouch<br>“이거 우리가 알던 파우치랑 완전 다르잖아!?”</dd></dl></div>
+      <div class="item"><h3>글로벌 IP 상품</h3><dl><dt>필수 촬영 내용</dt><dd>틈결 단독·선발매 상품 중심</dd><dt>전달할 메시지</dt><dd>틈결에 방문해야 발견할 수 있는 상품<br><span class="sub">→ 틈결에서만 선공개되는 특별 몬치치 파우치류 상품</span></dd></dl></div>
+      <div class="item"><h3>DIY 프로모션</h3><dl><dt>필수 촬영 내용</dt><dd>직접 참여하고 완성하는 과정</dd><dt>전달할 메시지</dt><dd>상품을 구매하는 것 이상의 즐거움<br><span class="sub">→ 익숙한 일상이었던 서울을 나만의 키링으로 꾸밀 수 있는 DIY존</span></dd></dl></div>
+      <div class="item"><h3>2층 패션 팝업</h3><dl><dt>필수 촬영 내용</dt><dd>방문 주차의 패션 브랜드 및 구매 혜택</dd><dt>전달할 메시지</dt><dd>매주 새로운 브랜드를 만날 수 있는 공간<br><span class="sub">→ 해당 주간에 진행되는 패션 브랜드 언급</span></dd></dl></div>
+      <div class="item"><h3>3층 체험존</h3><dl><dt>필수 촬영 내용</dt><dd>직접 체험하고 사진을 촬영하는 모습</dd><dt>전달할 메시지</dt><dd>쇼핑과 함께 즐기는 이색적인 공간<br>나의 방명록을 아이코닉하게 남길 수 있는 곳</dd></dl></div>
+      <div class="item"><h3>방문 안내</h3><dl><dt>필수 촬영 내용</dt><dd>위치 · 운영시간</dd><dt>전달할 메시지</dt><dd>지금 방문해야 하는 이유<br><span class="sub">운영시간 11:00 – 20:00<br>서울 성동구 서울숲4길 22-13</span></dd></dl></div>
+      <div class="item wide"><h3>혜택 안내</h3><dl><dt>필수 촬영 내용</dt><dd>진행 중인 혜택</dd><dt>전달할 메시지</dt><dd>12/6 – 12/9 선착순 100명, 100% 당첨 럭키드로우 참여 가능<br><span class="sub">특별 몬치치 상품을 경품으로 받을 수 있어요. 아래 사전 예약 혜택은 참고용이며, 내용이 다 들어갈 필요는 없습니다.</span></dd></dl></div>
     </div>
+  </div>
+
+  <div id="perks">
+    <h2>사전 예약 혜택</h2>
+    <p class="perks-note">Pre-open special · 참고용 (콘텐츠에 다 들어갈 필요는 없어요)</p>
+    <ol class="perks">
+      <li><b>1F 상품 5만원 이상 구매 시, 나만의 DIY 키링 제작 기회 제공</b><span>서울의 과거와 현재를 담은 키링</span></li>
+      <li><b>1F 상품 10만원 이상 구매 시, 틈결 오리지널 상품 증정</b><span>ON-BAG POUCH 컬렉션 상품 · 1일 1회 한정 (1인 기준)</span></li>
+      <li><b>100명 한정, 100% 당첨! 스페셜 럭키드로우</b><span>몬치치·에스더버니 등 틈결 단독 상품 포함<br>12/6(일) – 12/9(수) 매일 11:00 – 13:00 · 스페셜 몬치치 상품 20명 증정</span></li>
+    </ol>
   </div>
 
 
