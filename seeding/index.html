@@ -201,6 +201,20 @@ td.k{color:var(--accent)}
 .due-date{font-family:var(--f-display);font-size:clamp(26px,6vw,34px);font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
 .due-date small{font-family:var(--f-body);font-size:16px;font-weight:700;margin-left:6px}
 
+/* ---- seeding brand guide ---- */
+.concept-body{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.3);font-size:15.5px;line-height:1.75;opacity:.95}
+.prose .ask{font-size:17px;font-weight:700;color:var(--accent)}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:820px){.products{grid-template-columns:1fr}}
+.product{padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:8px;display:grid;gap:8px;align-content:start}
+.product .label{font-family:var(--f-display);font-weight:700;font-size:13px;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.product h3{margin:0;font-size:18px;font-weight:900}
+.product .key{font-weight:700;font-size:16px}
+.product p:last-child{font-size:15px;color:var(--muted);line-height:1.7}
+.g4 td.k{width:150px}
+.closing{display:grid;gap:10px;padding:20px;border:1px dashed var(--line);border-radius:8px;font-size:15.5px}
+.closing .sign{margin-top:6px;font-family:var(--f-display);font-weight:700;letter-spacing:.08em;color:var(--accent)}
+
 /* ---- lock ---- */
 .lock{min-height:60vh;display:grid;place-items:center}
 .lock form{width:100%;max-width:340px;display:grid;gap:12px;padding:28px 22px;background:var(--surface);border:1px solid var(--line);border-radius:10px;text-align:center}
@@ -233,7 +247,6 @@ td.k{color:var(--accent)}
   <div class="guide-head">
     <div class="eyebrow">03 · 상품 시딩 콘텐츠</div>
     <h2>상품 시딩 가이드</h2>
-    <p class="note">자세한 가이드는 추후 전달 예정입니다.</p>
     <div class="facts">
       <span class="fact"><b>목표 반응</b>“이건 나도 사고 싶다.”</span>
     </div>
@@ -258,40 +271,78 @@ td.k{color:var(--accent)}
   </div>
 
   <div class="concept">
-    <div class="eyebrow">상품 기획 배경</div>
-    <q>파우치도 이제, 취향을 입는다.</q>
-  </div>
-  <div class="prose">
-    <p>매일 사용하는 파우치에도 패션처럼 나만의 취향을 담을 수 있지 않을까?</p>
-    <p>틈결의 ON-BAG POUCH는 셔츠, 비니, 스커트 등 패션에서 발견한 실루엣과 디테일을 파우치에 재해석한 오리지널 컬렉션입니다.</p>
-    <p>뷰티 파우치의 실용적인 기능은 유지하면서, 가방에 달거나 손에 들고 다니며 자신의 취향을 표현할 수 있는 새로운 패션 아이템을 제안합니다.</p>
+    <div class="eyebrow">The art of discovery</div>
+    <q>파우치도 이젠 취향이야.</q>
+    <p class="concept-body"><b>CORE MESSAGE — FROM INSIDE TO OUTSIDE.</b><br>가방 속에 숨겨두던 파우치, 이제는 나의 취향을 드러내는 패션 아이템으로.<br>틈결은 매일 사용하는 익숙한 물건에 새로운 시선을 더해, 자신의 취향을 표현하는 즐거움을 제안합니다.</p>
   </div>
 
   <div>
-    <h2>제품 핵심 소구점 및 USP</h2>
-    <div class="tbl"><table class="g3">
-      <thead><tr><th>USP</th><th>소비자에게 전달할 구매 이유</th><th>권장 촬영 장면</th></tr></thead>
+    <h2>01. 콘텐츠에 담겨야 하는 브랜드 스토리</h2>
+    <div class="prose">
+      <p><b>브랜드의 시작은 작은 질문에서부터</b></p>
+      <p>우리는 매일 입는 옷과 신발, 들고 다니는 가방에는 자신의 취향을 담습니다. 그런데 매일 가방 속에 넣고 다니고, 하루에도 몇 번씩 꺼내 사용하는 파우치는 왜 그동안 단순한 수납용품으로만 생각했을까요?</p>
+      <p>틈결은 이러한 익숙한 일상에 질문을 던졌습니다.</p>
+      <p class="ask">“매일 나와 함께하는 파우치에도 내가 좋아하는 패션 스타일을 담을 수 있다면?”</p>
+      <p>프레피룩의 셔츠와 니트, Y2K 스타일의 캡과 퍼 소재, 겨울에 즐겨 쓰는 비니. 우리가 좋아하는 패션의 요소들을 파우치에 담아 가방 속에 머물던 물건을 가방 밖으로 꺼냈습니다.</p>
+      <p>단순히 소지품을 담는 물건이 아니라, 그날의 스타일과 기분에 따라 나의 취향을 표현할 수 있는 패션 아이템. 그것이 틈결이 ON-BAG POUCH를 기획한 이유입니다.</p>
+    </div>
+  </div>
+
+  <div>
+    <h3>크리에이터가 자연스럽게 전달할 수 있는 멘트</h3>
+    <div class="tbl"><table class="kv">
       <tbody>
-        <tr><td class="k">01. 패션을 입은 파우치</td><td data-label="구매 이유">기존 파우치와 차별화된 패션 디테일</td><td data-label="촬영">소재·실루엣·디테일 클로즈업</td></tr>
-        <tr><td class="k">02. 패션 액세서리로 활용</td><td data-label="구매 이유">가방에 포인트를 더하고 나만의 스타일 표현</td><td data-label="촬영">가방 착용 전후 비교</td></tr>
-        <tr><td class="k">03. 실용적인 뷰티 수납</td><td data-label="구매 이유">뷰티 아이템을 효율적으로 정리할 수 있는 내부 구성</td><td data-label="촬영">실제 화장품 수납 및 사용</td></tr>
-        <tr><td class="k">04. 취향에 따른 선택</td><td data-label="구매 이유">서로 다른 디자인의 7종 컬렉션</td><td data-label="촬영">여러 제품 비교 및 최애 제품 선택</td></tr>
-        <tr><td class="k">05. 12월 선물 아이템</td><td data-label="구매 이유">친구 또는 나 자신에게 선물하기 좋은 패션 소품</td><td data-label="촬영">선물 포장·언박싱·제품 전달</td></tr>
+        <tr><td class="k">일상 공감형</td><td>“생각해 보니까 매일 들고 다니는 파우치인데, 파우치에 제 취향을 담아볼 생각은 안 해봤더라고요.”</td></tr>
+        <tr><td class="k">패션 관심형</td><td>“가방이랑 신발은 그날의 룩에 맞춰 고르는데, 파우치는 왜 항상 똑같은 걸 썼을까요?”</td></tr>
+        <tr><td class="k">새로운 발견형</td><td>“파우치를 꼭 가방 안에 넣고 다녀야 한다는 생각을 바꿔준 브랜드예요.”</td></tr>
+        <tr><td class="k">브랜드 소개형</td><td>“틈결이라는 브랜드인데, 우리가 매일 사용하는 물건을 패션 아이템으로 새롭게 해석하는 게 재미있더라고요.”</td></tr>
+        <tr><td class="k">제품 반전형</td><td>“처음에는 가방에 다는 액세서리인 줄 알았는데, 이게 진짜 파우치예요.”</td></tr>
       </tbody>
     </table></div>
   </div>
 
   <div>
-    <h2>추천 콘텐츠 유형</h2>
-    <div class="types five">
-      <div class="type"><span class="label">What's in my pouch</span><blockquote>“요즘 제가 매일 들고 다니는 파우치인데요.”</blockquote><span class="hint">핵심 구매 유도 · 수납 기능</span></div>
-      <div class="type"><span class="label">Bag styling</span><blockquote>“가방 새로 안 사고 분위기 바꾸는 방법.”</blockquote><span class="hint">핵심 구매 유도 · 스타일링 차별성</span></div>
-      <div class="type"><span class="label">Fashion item review</span><blockquote>“이게 옷이 아니라 파우치라고?”</blockquote><span class="hint">핵심 구매 유도 · 디자인 독창성</span></div>
-      <div class="type"><span class="label">December gift</span><blockquote>“12월에 친구한테 선물하기 좋은 아이템.”</blockquote><span class="hint">핵심 구매 유도 · 선물 수요</span></div>
-      <div class="type"><span class="label">Daily outfit</span><blockquote>“요즘 제 데일리룩에 꼭 추가하는 아이템.”</blockquote><span class="hint">핵심 구매 유도 · 일상 활용도</span></div>
+    <h2>02. 제품별 핵심 소구점</h2>
+    <div class="products">
+      <div class="product"><span class="label">Product 01</span><h3>프레피 셔츠 파우치 &amp; 스크런치 세트</h3><p class="key">내가 좋아하는 패션을 파우치에도.</p><p>프레피룩에서 발견한 셔츠의 칼라와 니트 레이어드 디테일을 파우치로 재해석한 제품입니다. 특히 손에 들고 다니는 소지품이 많은 Grip Girl에게 새로운 사용 경험을 제안합니다. 손목에 걸거나 가방에 연결해 스타일링하고, 스크런치로 머리를 묶을 수도 있습니다. 가방에서 꺼낸 파우치와 머리에 묶은 스크런치가 같은 무드라면 얼마나 멋있을까? 상상하며 기획한 제품입니다.</p></div>
+      <div class="product"><span class="label">Product 02</span><h3>키치 캡 파우치 &amp; 스크런치 세트</h3><p class="key">모자인 줄 알았지? 사실 파우치야.</p><p>캡 모자의 실루엣에 핑크 컬러와 리본 디테일을 더하고, 퍼 스크런치를 함께 구성해 Y2K 감성을 일상 속에서 즐길 수 있도록 기획한 제품입니다. 포인트 액세서리로 쓸 수 있을 뿐 아니라 쿠션과 립이 들어갈 수 있도록 공간을 구성해 휴대성도 좋습니다. 토끼퍼가 제품의 퀄리티를 더욱 고급스럽게 보여줍니다!</p></div>
+      <div class="product"><span class="label">Product 03</span><h3>미야오 비니 파우치 3종</h3><p class="key">오늘의 취향을 가방에 걸다.</p><p>언뜻 보면 고양이 귀가 달린 비니처럼 보이지만 작은 소지품을 담을 수 있는 파우치입니다. 니트와 퍼 소재, 컬러에 따라 서로 다른 패션 스타일을 표현할 수 있도록 기획했습니다. 넉넉한 수납공간에 다양한 뷰티 제품을 담을 수 있고, 가방 안과 밖에서 모두 쓸 수 있는 활용도 높은 제품이에요.</p></div>
     </div>
   </div>
 
+  <div>
+    <h2>03. 콘텐츠 유형</h2>
+    <div class="tbl"><table class="g3 g4">
+      <thead><tr><th>콘텐츠 유형</th><th>핵심 기획</th><th>추천 제품</th><th>구매 유도 포인트</th></tr></thead>
+      <tbody>
+        <tr><td class="k">What's in my bag</td><td data-label="기획">평소 사용하는 소지품 및 파우치 소개, 가방에 직접 달고 OOTD 설명</td><td data-label="제품">미야오 비니 파우치 3종</td><td data-label="포인트">실용성 + 디자인</td></tr>
+        <tr><td class="k">Bag styling</td><td data-label="기획">평범한 가방의 스타일링 전후 비교, 파우치에서 립·쿠션을 꺼내 화장 수정하기</td><td data-label="제품">미야오 비니 · 키치 캡</td><td data-label="포인트">가방 꾸미기</td></tr>
+        <tr><td class="k">Gift guide</td><td data-label="기획">취향이 뚜렷한 친구를 위한 선물 추천. 스크런치로도 쓸 수 있어 생일·연말 선물로 취향 저격!</td><td data-label="제품">전 제품</td><td data-label="포인트">패키지 및 선물 가치</td></tr>
+        <tr><td class="k">Product discovery</td><td data-label="기획">처음 보는 형태의 파우치 발견</td><td data-label="제품">전 제품</td><td data-label="포인트">반전 디자인</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div>
+    <h2>04. 필수 콘텐츠 구성</h2>
+    <p class="note" style="margin-bottom:12px">공동작업자 <b>@teumgyul_official</b> 필수</p>
+    <ol class="flowlist">
+      <li><b>후킹</b><span>제품의 독특한 디자인 또는 스타일링을 영상 초반에 노출</span></li>
+      <li><b>브랜드 스토리</b><span>매일 사용하는 파우치에도 나의 취향을 담을 수 있다는 메시지</span></li>
+      <li><b>제품 디테일</b><span>제품의 실루엣, 소재, 패션에서 가져온 디자인 요소</span></li>
+      <li><b>실제 사용</b><span>파우치를 열고 소지품을 넣거나 꺼내는 모습</span></li>
+      <li><b>스타일링</b><span>실제 착장 및 가방에 매치한 모습</span></li>
+      <li><b>세트 구성</b><span>스크런치 세트 제품의 경우 헤어 및 손목 활용 모습</span></li>
+      <li><b>구매 안내</b><span>틈결 브랜드명, 제품명 및 구매 가능 채널</span></li>
+    </ol>
+  </div>
+
+  <div class="closing">
+    <p>틈결은 우리가 익숙하게 사용하던 물건에서 새로운 즐거움을 발견하고, 자신만의 취향을 표현할 수 있는 상품을 만들어가고 있습니다. 이번 ON-BAG POUCH 역시 단순히 예쁜 파우치를 만들기보다는, 매일 사용하는 작은 소지품 하나에도 자신의 취향을 담는 즐거움을 전하고자 기획한 상품입니다.</p>
+    <p>크리에이터님께서도 제품을 직접 사용하시면서 발견한 매력과 새로운 스타일링의 즐거움을 자신만의 감각과 개성으로 표현해 주시면 좋겠습니다. 가이드에 담긴 내용을 그대로 전달하기보다는 크리에이터님만의 시선으로 틈결의 상품을 해석하고, 그 매력이 많은 분께 자연스럽게 전해지기를 기대합니다.</p>
+    <p>틈결의 새로운 도전에 함께해 주셔서 감사드리며, 좋은 콘텐츠 잘 부탁드립니다. :)</p>
+    <p class="sign">DISCOVER BEYOND THE FAMILIAR.<br>TEUMGYUL</p>
+  </div>
 
   <div>
     <h2>리워드 안내</h2>
