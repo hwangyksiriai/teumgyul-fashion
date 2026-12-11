@@ -204,13 +204,20 @@ td.k{color:var(--accent)}
 /* ---- seeding brand guide ---- */
 .concept-body{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.3);font-size:15.5px;line-height:1.75;opacity:.95}
 .prose .ask{font-size:17px;font-weight:700;color:var(--accent)}
-.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media (max-width:820px){.products{grid-template-columns:1fr}}
-.product{padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:8px;display:grid;gap:8px;align-content:start}
+.products{display:grid;gap:12px}
+.product{padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:8px;display:grid;grid-template-columns:170px 1fr;gap:20px;align-items:center}
+.product .pics{display:grid;gap:6px}
+.product.trio{grid-template-columns:minmax(0,370px) 1fr}
+.product .pics.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.product .pics img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px}
+.product .pics.three img{border-radius:6px}
+.product .txt{display:grid;gap:6px;align-content:start}
 .product .label{font-family:var(--f-display);font-weight:700;font-size:13px;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
 .product h3{margin:0;font-size:18px;font-weight:900}
+.product h3 small{font-size:13px;font-weight:700;color:var(--muted);margin-left:4px}
 .product .key{font-weight:700;font-size:16px}
-.product p:last-child{font-size:15px;color:var(--muted);line-height:1.7}
+.product ul{margin:2px 0 0;padding-left:18px;display:grid;gap:2px;font-size:15px;color:var(--muted);line-height:1.6}
+@media (max-width:640px){.product,.product.trio{grid-template-columns:1fr;gap:12px}.product .pics:not(.three){max-width:160px}}
 .g4 td.k{width:150px}
 .closing{display:grid;gap:10px;padding:20px;border:1px dashed var(--line);border-radius:8px;font-size:15.5px}
 .closing .sign{margin-top:6px;font-family:var(--f-display);font-weight:700;letter-spacing:.08em;color:var(--accent)}
@@ -312,9 +319,9 @@ main .callout p{font-size:clamp(19px,4.2vw,23px);font-weight:900;line-height:1.4
   <div>
     <h2>02. 제품별 핵심 소구점</h2>
     <div class="products">
-      <div class="product"><span class="label">Product 01</span><h3>프레피 셔츠 파우치 &amp; 스크런치 세트</h3><p class="key">내가 좋아하는 패션을 파우치에도.</p><p>프레피룩에서 발견한 셔츠의 칼라와 니트 레이어드 디테일을 파우치로 재해석한 제품입니다. 특히 손에 들고 다니는 소지품이 많은 Grip Girl에게 새로운 사용 경험을 제안합니다. 손목에 걸거나 가방에 연결해 스타일링하고, 스크런치로 머리를 묶을 수도 있습니다. 가방에서 꺼낸 파우치와 머리에 묶은 스크런치가 같은 무드라면 얼마나 멋있을까? 상상하며 기획한 제품입니다.</p></div>
-      <div class="product"><span class="label">Product 02</span><h3>키치 캡 파우치 &amp; 스크런치 세트</h3><p class="key">모자인 줄 알았지? 사실 파우치야.</p><p>캡 모자의 실루엣에 핑크 컬러와 리본 디테일을 더하고, 퍼 스크런치를 함께 구성해 Y2K 감성을 일상 속에서 즐길 수 있도록 기획한 제품입니다. 포인트 액세서리로 쓸 수 있을 뿐 아니라 쿠션과 립이 들어갈 수 있도록 공간을 구성해 휴대성도 좋습니다. 토끼퍼가 제품의 퀄리티를 더욱 고급스럽게 보여줍니다!</p></div>
-      <div class="product"><span class="label">Product 03</span><h3>미야오 비니 파우치 3종</h3><p class="key">오늘의 취향을 가방에 걸다.</p><p>언뜻 보면 고양이 귀가 달린 비니처럼 보이지만 작은 소지품을 담을 수 있는 파우치입니다. 니트와 퍼 소재, 컬러에 따라 서로 다른 패션 스타일을 표현할 수 있도록 기획했습니다. 넉넉한 수납공간에 다양한 뷰티 제품을 담을 수 있고, 가방 안과 밖에서 모두 쓸 수 있는 활용도 높은 제품이에요.</p></div>
+      <div class="product"><div class="pics"><img src="/images/pouch-01-preppy-shirt.png" alt="프레피 셔츠 파우치 & 스크런치 세트" width="240" height="240" loading="lazy"></div><div class="txt"><span class="label">Product 01</span><h3>프레피 셔츠 파우치 &amp; 스크런치 세트</h3><p class="key">내가 좋아하는 패션을 파우치에도.</p><ul><li>프레피룩 셔츠 칼라 · 니트 레이어드 디테일</li><li>손목에 걸거나 가방에 연결 (Grip Girl 추천)</li><li>스크런치로 머리까지 같은 무드 완성</li></ul></div></div>
+      <div class="product"><div class="pics"><img src="/images/pouch-02-kitsch-cap.png" alt="키치 캡 파우치 & 스크런치 세트" width="240" height="240" loading="lazy"></div><div class="txt"><span class="label">Product 02</span><h3>키치 캡 파우치 &amp; 스크런치 세트</h3><p class="key">모자인 줄 알았지? 사실 파우치야.</p><ul><li>핑크 캡 실루엣 + 리본, Y2K 감성</li><li>쿠션 · 립이 들어가는 수납공간</li><li>토끼퍼 스크런치로 고급스러운 포인트</li></ul></div></div>
+      <div class="product trio"><div class="pics three"><img src="/images/pouch-03-meow-black.png" alt="블랙 미야오 비니 파우치" width="240" height="240" loading="lazy"><img src="/images/pouch-04-meow-pink.png" alt="핑크 미야오 비니 파우치" width="240" height="240" loading="lazy"><img src="/images/pouch-05-meow-bambi.png" alt="밤비 미야오 비니 파우치" width="240" height="240" loading="lazy"></div><div class="txt"><span class="label">Product 03</span><h3>미야오 비니 파우치 3종 <small>블랙 · 핑크 · 밤비</small></h3><p class="key">오늘의 취향을 가방에 걸다.</p><ul><li>고양이 귀 비니처럼 보이는 파우치</li><li>니트 · 퍼 소재와 컬러별로 다른 스타일</li><li>넉넉한 뷰티 수납, 가방 안팎 모두 활용</li></ul></div></div>
     </div>
   </div>
 
